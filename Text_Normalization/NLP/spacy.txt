@@ -1,0 +1,5 @@
+apply Pipeline text , 
+                texT span multiple sentence , 
+                contain arbitarY spaCe , 
+                Allignment original string preserveD 
+             
