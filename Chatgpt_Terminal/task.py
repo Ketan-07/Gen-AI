@@ -38,7 +38,7 @@ session_id = session_1
 
 user input - 
 
-Don you want to continuethe session 
+Don you want to continue the session 
 yes
 no
 
